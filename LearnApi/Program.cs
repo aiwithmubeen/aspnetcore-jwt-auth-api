@@ -58,7 +58,7 @@ builder.Services.AddRateLimiter(x => x.AddFixedWindowLimiter(policyName: "fixedw
     option.PermitLimit = 1;
     option.QueueLimit = 0;
     option.QueueProcessingOrder = System.Threading.RateLimiting.QueueProcessingOrder.OldestFirst;
-}).RejectionStatusCode = 401);
+}).RejectionStatusCode = StatusCodes.Status429TooManyRequests);
 
 //Register Basic Authentication
 //builder.Services.AddAuthentication("BasicAuthentication").AddScheme<AuthenticationSchemeOptions, BasicAuthenticationHandler>("BasicAuthentication", null);

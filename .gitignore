@@ -1,0 +1,28 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+Serilog/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Secrets and local settings
+appsettings.Local.json
+*.env
+
+# Runtime files created by the API
+**/wwwroot/Upload/*
+**/wwwroot/Export/*
+
+# OS files
+Thumbs.db
+.DS_Store
+!**/wwwroot/Upload/.gitkeep
+!**/wwwroot/Export/.gitkeep
+**/Properties/PublishProfiles/
